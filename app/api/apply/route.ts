@@ -188,7 +188,7 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         from: fromEmail,
-        to: ["lumiereofm@gmail.com"],
+        to: ["chschs069@gmail.com"],
         reply_to: application.email,
         subject: `Creator management application - ${application.name}`,
         text,
